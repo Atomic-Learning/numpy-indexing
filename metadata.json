@@ -1,22 +1,22 @@
 {
-    "title": "",
-    "slug": "",
-    "description": "",
-    "authors": [
-        "",
-        ""
-    ],
-    "tags": [
-        "",
-        ""
-    ],
-    "duration": 0,
-    "prerequisites": [
-        "",
-        ""
-    ],
-    "related": [
-        "",
-        ""
-    ]
+  "title": "NumPy: Indexing",
+  "slug": "numpy-indexing",
+  "description": "Select a single NumPy array item with integer indices and understand how dimensionality is reduced.",
+  "authors": [
+    "chris-cooling",
+    "giorgia-del-missier"
+  ],
+  "tags": [
+    "python",
+    "numpy"
+  ],
+  "duration": 3,
+  "prerequisites": [
+    "python-indexing",
+    "numpy-arrays",
+    "numpy-arange"
+  ],
+  "related": [
+    "numpy-every-index-in-a-dimension"
+  ]
 }
