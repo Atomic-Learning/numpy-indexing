@@ -18,5 +18,8 @@
   ],
   "related": [
     "numpy-every-index-in-a-dimension"
+  ],
+  "python_packages": [
+    "numpy"
   ]
 }
