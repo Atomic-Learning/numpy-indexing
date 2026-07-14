@@ -17,7 +17,7 @@
     "numpy-arange"
   ],
   "related": [
-    "numpy-every-index-in-a-dimension"
+    "numpy-slicing"
   ],
   "python_packages": [
     "numpy"
