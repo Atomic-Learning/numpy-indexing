@@ -1,6 +1,6 @@
 # 1D Arrays
 
-Indexing a 1D NumPy is the same as indexing a Python list. You can use a single integer to select an item from the array. Just like lists, the first item in the array is at index 0.
+Indexing a 1D NumPy is the same as indexing a Python list. You can use a single integer in square brackets to select an item from the array. Just like lists, the first item in the array is at index 0.
 
 ```py-cell
 import numpy as np
